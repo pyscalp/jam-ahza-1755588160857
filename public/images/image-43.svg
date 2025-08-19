@@ -1,0 +1,10 @@
+<!-- public/images/watch9.svg -->
+<svg width="200" height="200" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+<circle cx="100" cy="100" r="70" fill="#FEF3C7" stroke="#F59E0B" stroke-width="4"/>
+<circle cx="100" cy="100" r="55" fill="#FFFFFF" stroke="#D97706" stroke-width="3"/>
+<circle cx="100" cy="100" r="4" fill="#B45309"/>
+<path d="M100 75V100L115 110" stroke="#B45309" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M100 100L110 85" stroke="#B45309" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="60" y="170" width="80" height="15" rx="7.5" fill="#F59E0B"/>
+<rect x="60" y="15" width="80" height="15" rx="7.5" fill="#F59E0B"/>
+</svg>
